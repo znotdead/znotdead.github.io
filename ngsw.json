@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1794599597361,
+  "timestamp": 1797028187951,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -11,11 +11,14 @@
         "ignoreVary": true
       },
       "urls": [
+        "/chunk-6CHLJBGY.js",
+        "/chunk-KQQSQMKH.js",
+        "/chunk-RWQCN2QF.js",
         "/favicon.jpeg",
         "/index.html",
-        "/main-TJANM4CR.js",
+        "/main-YU4MIAZK.js",
         "/manifest.webmanifest",
-        "/styles-6NFD7NWL.css"
+        "/styles-KEJAFKGE.css"
       ],
       "patterns": []
     },
@@ -29,6 +32,7 @@
       "urls": [
         "/ico/books.png",
         "/ico/car.png",
+        "/ico/checkcart.svg",
         "/ico/health.png",
         "/ico/knitting.png",
         "/ico/logo.png",
@@ -40,6 +44,7 @@
         "/ico/songs.png",
         "/ico/vim.png",
         "/ico/znotdead.png",
+        "/icons/apple-touch-icon.png",
         "/icons/icon-128x128.png",
         "/icons/icon-144x144.png",
         "/icons/icon-152x152.png",
@@ -47,16 +52,22 @@
         "/icons/icon-384x384.png",
         "/icons/icon-512x512.png",
         "/icons/icon-72x72.png",
-        "/icons/icon-96x96.png"
+        "/icons/icon-96x96.png",
+        "/icons/icon-maskable-192x192.png",
+        "/icons/icon-maskable-512x512.png"
       ],
       "patterns": []
     }
   ],
   "dataGroups": [],
   "hashTable": {
+    "/chunk-6CHLJBGY.js": "dde0f3e814e5687194faa4b86e7a236190b79977",
+    "/chunk-KQQSQMKH.js": "1bea1c79b4d232dc137a1649ada7fd596e671d89",
+    "/chunk-RWQCN2QF.js": "0cc7d95f874fbe72a33b072e94c567abdf4724df",
     "/favicon.jpeg": "ee2160a5c7efda685a40bb5c16892b05bafe49d3",
     "/ico/books.png": "efe36a9c7a90157d133265b2898f0b83a0f64f53",
     "/ico/car.png": "419d4d1806e7f4d20bcb7eb4c9350af5e8dd5d7d",
+    "/ico/checkcart.svg": "3c60279ba0d42e77ffcf977b21d9ccf507285216",
     "/ico/health.png": "a6e15cbf8a08bd96280f160c3a24efcb12386931",
     "/ico/knitting.png": "36efe6ac3b31c0eb371e2f580f234d823f9a6aed",
     "/ico/logo.png": "dac17292de20763026372042813ecdb7772eabcf",
@@ -68,6 +79,7 @@
     "/ico/songs.png": "4db67206abf900c4c8e134c71c5a6d73c85cb591",
     "/ico/vim.png": "9bb666073b356c4cc772a71b541ce6b49414eb12",
     "/ico/znotdead.png": "9f9108907785962d241cae4ea0281fc6b85dec4a",
+    "/icons/apple-touch-icon.png": "c60cccf7251c0c976767000be5eb4e3f25691e27",
     "/icons/icon-128x128.png": "eeb067dee4486596646ec1eee91bc8418749b7c7",
     "/icons/icon-144x144.png": "e11aa845c2d7ec24c1a68a6ef0dd16099a8623d5",
     "/icons/icon-152x152.png": "2c93abb06970d8ce790996a22d7a2f077f73820a",
@@ -76,10 +88,12 @@
     "/icons/icon-512x512.png": "a5a7d9b39d085caedd89f87cd6ce522a38e8f2b8",
     "/icons/icon-72x72.png": "fa840336216777738854ecf7322c1c45fd22fa41",
     "/icons/icon-96x96.png": "787b479128b182adc456dc8ac595b5c39e213090",
-    "/index.html": "0ae3b39aeccb9505cfa59a2e84a400c2de0ed61c",
-    "/main-TJANM4CR.js": "f46a1be8c58cf3cc571935ebf96b2b8fdac7c764",
-    "/manifest.webmanifest": "84d753c61851fcdf75c314bb912453e5b3cdd421",
-    "/styles-6NFD7NWL.css": "7b6f184c25c38566d7611342bb6b76aac0a13bd6"
+    "/icons/icon-maskable-192x192.png": "677636d07a5f4e6cec7a90993ed28c41aaf55f2f",
+    "/icons/icon-maskable-512x512.png": "2f9458fbd704bd44529dfdceaa38ef396a98ada0",
+    "/index.html": "966910d607dc1e2a6a66cc9102c68d1e6f5f5ed2",
+    "/main-YU4MIAZK.js": "6f3eba86b6c952c28e6fd2b1082947b54faea77c",
+    "/manifest.webmanifest": "159940b3c9ece8ae891c841360213be72b140c52",
+    "/styles-KEJAFKGE.css": "8621d18960d996f8a849594eae1c25bc62fea756"
   },
   "navigationUrls": [
     {
