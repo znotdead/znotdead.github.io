@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797181742500,
+  "timestamp": 1797192333401,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -11,14 +11,14 @@
         "ignoreVary": true
       },
       "urls": [
-        "/chunk-BkNfG8kx.js",
-        "/chunk-DWBMlGhX.js",
-        "/chunk-pAP0Inrw.js",
+        "/chunk-ByaZK2RT.js",
+        "/chunk-ClcOeCpV.js",
+        "/chunk-Cm611cNp.js",
         "/favicon.jpeg",
         "/index.html",
-        "/main-G3EKED7W.js",
+        "/main-ATH7ZT4C.js",
         "/manifest.webmanifest",
-        "/styles-LHIG4VNQ.css"
+        "/styles-Y4ORZJRQ.css"
       ],
       "patterns": []
     },
@@ -61,9 +61,9 @@
   ],
   "dataGroups": [],
   "hashTable": {
-    "/chunk-BkNfG8kx.js": "f4c7bcc65123d5421c169635dc5b1d969b1e23fe",
-    "/chunk-DWBMlGhX.js": "5c5aa5132dcfa2aaa7d1dfd5f6f736828acd1b25",
-    "/chunk-pAP0Inrw.js": "04af3aaf027f7655929585581dfbedb59d738604",
+    "/chunk-ByaZK2RT.js": "ff72c7f3ea415443a6874614a8c0691fc6afa805",
+    "/chunk-ClcOeCpV.js": "edb08dc60e46702d123a9eb2401b5c19e6e71672",
+    "/chunk-Cm611cNp.js": "fc1958e0403a0c4ca91777f14593031a8544c4e5",
     "/favicon.jpeg": "ee2160a5c7efda685a40bb5c16892b05bafe49d3",
     "/ico/books.png": "efe36a9c7a90157d133265b2898f0b83a0f64f53",
     "/ico/car.png": "419d4d1806e7f4d20bcb7eb4c9350af5e8dd5d7d",
@@ -90,10 +90,10 @@
     "/icons/icon-96x96.png": "787b479128b182adc456dc8ac595b5c39e213090",
     "/icons/icon-maskable-192x192.png": "677636d07a5f4e6cec7a90993ed28c41aaf55f2f",
     "/icons/icon-maskable-512x512.png": "2f9458fbd704bd44529dfdceaa38ef396a98ada0",
-    "/index.html": "1c05d03f98b1155b3093c589cc9540096ccf88ff",
-    "/main-G3EKED7W.js": "d44fb8a6b8be972566c4e1c9dab832ae750d1a64",
+    "/index.html": "41c8b188fdcf43eab400a5dab0dd062279aec1f1",
+    "/main-ATH7ZT4C.js": "8fd0b6b66131e34f474abc32175d1520f0934792",
     "/manifest.webmanifest": "159940b3c9ece8ae891c841360213be72b140c52",
-    "/styles-LHIG4VNQ.css": "1474a00ea92e5905a40c2d4319d98e8608a0a72e"
+    "/styles-Y4ORZJRQ.css": "e5cb73cac10db03a84abe958ee1762cc9c42cb17"
   },
   "navigationUrls": [
     {
