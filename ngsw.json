@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797466734665,
+  "timestamp": 1797471824892,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -11,14 +11,14 @@
         "ignoreVary": true
       },
       "urls": [
-        "/chunk-ClQITLJn.js",
-        "/chunk-DpGMjFKq.js",
-        "/chunk-oxW6lNaj.js",
+        "/chunk-BwwBsbY0.js",
+        "/chunk-DHSn4oPq.js",
+        "/chunk-DyTCOAqB.js",
         "/favicon.jpeg",
         "/index.html",
-        "/main-BIDV67NK.js",
+        "/main-3LSCS5LU.js",
         "/manifest.webmanifest",
-        "/styles-IJIKW6BW.css"
+        "/styles-WQIMO4XV.css"
       ],
       "patterns": []
     },
@@ -61,9 +61,9 @@
   ],
   "dataGroups": [],
   "hashTable": {
-    "/chunk-ClQITLJn.js": "31c8cf5f2975262114afea20d73e424c45faeafe",
-    "/chunk-DpGMjFKq.js": "cff65287bc149dec4707edb8cd0be3031cdd7ef6",
-    "/chunk-oxW6lNaj.js": "1fc80615818a4c09b8d0b32d247689d3917bcca3",
+    "/chunk-BwwBsbY0.js": "f0359f987640d27432c01ab78f872cee27309930",
+    "/chunk-DHSn4oPq.js": "3e6862a3d586a4d0c57b53622b7d9cd25505df78",
+    "/chunk-DyTCOAqB.js": "0b9f7a4275be5151d7e8c82c845c0d07e3a57e9f",
     "/favicon.jpeg": "ee2160a5c7efda685a40bb5c16892b05bafe49d3",
     "/ico/books.png": "efe36a9c7a90157d133265b2898f0b83a0f64f53",
     "/ico/car.png": "419d4d1806e7f4d20bcb7eb4c9350af5e8dd5d7d",
@@ -90,10 +90,10 @@
     "/icons/icon-96x96.png": "787b479128b182adc456dc8ac595b5c39e213090",
     "/icons/icon-maskable-192x192.png": "677636d07a5f4e6cec7a90993ed28c41aaf55f2f",
     "/icons/icon-maskable-512x512.png": "2f9458fbd704bd44529dfdceaa38ef396a98ada0",
-    "/index.html": "2706f19e11f9c628a6904021481c4e7b4da89c09",
-    "/main-BIDV67NK.js": "68e7f9d5973c62be1acaf4376c5db71f920dc6f0",
+    "/index.html": "940eb66bbcb1d4d3ee852b8dfbc30d009baeb381",
+    "/main-3LSCS5LU.js": "7a6c6bea6c77e5609d4c8a122b0fa61b40ff4536",
     "/manifest.webmanifest": "159940b3c9ece8ae891c841360213be72b140c52",
-    "/styles-IJIKW6BW.css": "7a65a8079449d33daac6fa4b429e53aecc725331"
+    "/styles-WQIMO4XV.css": "486408ef16fbaccd67571beb31a89b4d504bae44"
   },
   "navigationUrls": [
     {
