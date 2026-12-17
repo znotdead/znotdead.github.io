@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797524420507,
+  "timestamp": 1797537095053,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -11,14 +11,14 @@
         "ignoreVary": true
       },
       "urls": [
-        "/chunk-C5KR8MWf.js",
-        "/chunk-Y-Z4YNyh.js",
-        "/chunk-a2-kCZdQ.js",
+        "/chunk-BuQfpsfj.js",
+        "/chunk-CjRDzCyo.js",
+        "/chunk-xl6AEDe7.js",
         "/favicon.jpeg",
         "/index.html",
-        "/main-B67JRYUF.js",
+        "/main-QJF4BLEP.js",
         "/manifest.webmanifest",
-        "/styles-ZSVIKMHT.css"
+        "/styles-OAECTFZC.css"
       ],
       "patterns": []
     },
@@ -61,9 +61,9 @@
   ],
   "dataGroups": [],
   "hashTable": {
-    "/chunk-C5KR8MWf.js": "24fc8604f559d2b52a2093cf741af122a45ec147",
-    "/chunk-Y-Z4YNyh.js": "f605d677deb990acfcfdce5ffb050be71e8bef67",
-    "/chunk-a2-kCZdQ.js": "7d57f8aa361358fa79aa085376e9d740e9d3191a",
+    "/chunk-BuQfpsfj.js": "9c938765e7d6473fc0fd2ee8bf21050bc16c9c91",
+    "/chunk-CjRDzCyo.js": "7f4bbe8f15cbda98dba46a98b03dc3bab6492493",
+    "/chunk-xl6AEDe7.js": "c371f8326f49f5a15e9b5aedbe5f04b12d199ba8",
     "/favicon.jpeg": "ee2160a5c7efda685a40bb5c16892b05bafe49d3",
     "/ico/books.png": "efe36a9c7a90157d133265b2898f0b83a0f64f53",
     "/ico/car.png": "419d4d1806e7f4d20bcb7eb4c9350af5e8dd5d7d",
@@ -90,10 +90,10 @@
     "/icons/icon-96x96.png": "787b479128b182adc456dc8ac595b5c39e213090",
     "/icons/icon-maskable-192x192.png": "677636d07a5f4e6cec7a90993ed28c41aaf55f2f",
     "/icons/icon-maskable-512x512.png": "2f9458fbd704bd44529dfdceaa38ef396a98ada0",
-    "/index.html": "e3700728c1f9e6f3fad1367a068701e4a7581e35",
-    "/main-B67JRYUF.js": "71e26d0bddf67f3bab78c6d59503217ff840d1fd",
+    "/index.html": "235f9c7029451887372fc9a30f5601c6a6a18131",
+    "/main-QJF4BLEP.js": "a0ab80f53064ae98050bbeda4b2c42d061569cd8",
     "/manifest.webmanifest": "159940b3c9ece8ae891c841360213be72b140c52",
-    "/styles-ZSVIKMHT.css": "f5ca5773b2416400ae14da9705b7072c8dac3943"
+    "/styles-OAECTFZC.css": "e045a59473daa70c69953438206174f3a88d81b0"
   },
   "navigationUrls": [
     {
